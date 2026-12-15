@@ -108,3 +108,7 @@ Martín Velasco · Fundador de Creators Latam · Partner de Kommo · Cofundador 
 - Instagram: [@_creatorslatam](https://www.instagram.com/_creatorslatam)
 
 Si te sirvió, dale una estrella al repositorio y compártelo con otro emprendedor.
+
+---
+
+Estado del repo y cómo retomarlo: [`HANDOFF.md`](HANDOFF.md).
